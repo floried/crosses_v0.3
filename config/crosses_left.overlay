@@ -1,0 +1,21 @@
+#include "../../gggw-zmk-keebs/boards/shields/crosses/crosses.dtsi"
+
+&trackball_peripheral_split {
+    device = <&trackball_peripheral>;
+    input-processors
+        = <&zip_xy_to_scroll_mapper>
+        , <&zip_scroll_scaler 1 2>
+        , <&zip_ble_report_rate_limit>;
+
+
+    slow_scroll: slow_scroll {
+        layers = <3>;
+        input-processors
+          = <&zip_xy_to_scroll_mapper>
+          , <&zip_scroll_scaler 1 8> //1 4
+          , <&zip_ble_report_rate_limit>
+        //  , <&zip_scroll_snap>
+          ;
+    };
+
+};
