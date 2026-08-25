@@ -30,7 +30,7 @@
   };
   	normal_scroll {
     layers = <0 1 4 6>;  /* list every layer where mouse should work */
-    input-processors = 
+    input-processors 
       = <&zip_xy_to_scroll_mapper>
       , <&zip_scroll_scaler 1 1>
       //, <&zip_scroll_snap>              //  snap to a direction for macos
